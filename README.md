@@ -1,5 +1,5 @@
 # ECO346-LAB-FA24-BED-008
-# ECO346 LAB – FA24-BED-008
+
 
 **Course:** ECO346 – Data Visualization  
 **Student:** Afifa Farooq  
